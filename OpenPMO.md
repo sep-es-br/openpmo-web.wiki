@@ -1,9 +1,13 @@
 # O que é:
 O OpenPMO é um sistema de apoio às atividades dos escritórios de projetos e dos diversos gestores da organização, na gestão estratégica dos projetos contemplados no Planejamento Estratégico da organização.
 É um sistema capaz de se adaptar às características individuais de cada planejamento estratégico de cada escritório de projetos.
+O OpenPMO dispõe de ferramentas que auxiliarão:
+* os gestores dos projetos no macroplanejamento e acompanhamento  dos seus projetos, bem como no compartilhamento dessas informações com seus pares, parceiros, clientes e financiadores;
+* os gestores do escritório de projetos no monitoramento dos portfólios e na produção de informações estratégicas para a alta gestão;
 
 # O que não é:
-O OpenPMO não é um sistema de apoio à gestão operacional dos projetos, isto é, não acompanha o andamento de tarefas, mas sim a evolução mensal de entregas e a superação de marcos críticos.
+O OpenPMO não é um MS Project! Não é adequado à gestão de tarefas horárias, diárias ou semanais, mas sim ao monitoramento da evolução mensal das **entregas** e da superação dos marcos críticos dos projetos.
+O OpenPMO não é e nem será o gerente dos seus projetos.
 
 # Manual de Instalação
 (TBD)
@@ -11,4 +15,6 @@ O OpenPMO não é um sistema de apoio à gestão operacional dos projetos, isto 
 ## Autenticação
 Todas as ações no OpenPMO são protegidas e requerem autenticação prévia para execução. O OpenPMO utiliza serviço externo de autenticação, que é definido durante a instalação do sistema. A instalação do Governo do Estado do Espírito Santo, por exemplo utiliza o serviço [Acesso Cidadão](https://acessocidadao.es.gov.br/), que é o serviço de autenticação oficial do Governo do ES. Outras instalações poderão utilizar outros sistemas de autenticação como o Google, por exemplo, com algumas adaptações.
 ## Configurações e Cadastros
+(TBD)
 ## Planejamento e Gestão
+Uma vez configurado o seu escritório de projetos e ao menos um modelo de Planejamento Estratégico (Modelo de Plano), é hora de arregaçar as mangas e partir para o planejamento e a gestão dos seus projetos.
