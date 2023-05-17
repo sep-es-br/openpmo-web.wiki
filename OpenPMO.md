@@ -1,13 +1,13 @@
+# O que não é:
+O OpenPMO não é um MS Project! Não é adequado à gestão de tarefas horárias, diárias ou semanais, mas sim ao monitoramento da evolução mensal das **entregas** e da superação dos marcos críticos dos projetos.
+O OpenPMO não é e nem será o gerente dos seus projetos.
+
 # O que é:
 O OpenPMO é um sistema de apoio às atividades dos escritórios de projetos e dos diversos gestores da organização, na gestão estratégica dos projetos contemplados no Planejamento Estratégico da organização.
 É um sistema capaz de se adaptar às características individuais de cada planejamento estratégico de cada escritório de projetos.
 O OpenPMO dispõe de ferramentas que auxiliarão:
 * os gestores dos projetos no macroplanejamento e acompanhamento  dos seus projetos, bem como no compartilhamento dessas informações com seus pares, parceiros, clientes e financiadores;
 * os gestores do escritório de projetos no monitoramento dos portfólios e na produção de informações estratégicas para a alta gestão;
-
-# O que não é:
-O OpenPMO não é um MS Project! Não é adequado à gestão de tarefas horárias, diárias ou semanais, mas sim ao monitoramento da evolução mensal das **entregas** e da superação dos marcos críticos dos projetos.
-O OpenPMO não é e nem será o gerente dos seus projetos.
 
 # Manual de Instalação
 (TBD)
