@@ -6,5 +6,6 @@ O OpenPMO é um sistema de apoio às atividades dos escritórios de projetos e d
 O OpenPMO não é um sistema de apoio à gestão operacional dos projetos, isto é, não acompanha o andamento de tarefas, mas sim a evolução mensal de entregas e a superação de marcos críticos.
 
 # Manual do Usuário
-## Configuração e Cadastros
+## Autenticação
+## Configurações e Cadastros
 ## Planejamento e Gestão
