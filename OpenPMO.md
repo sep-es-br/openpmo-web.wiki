@@ -18,3 +18,4 @@ Todas as ações no OpenPMO são protegidas e requerem autenticação prévia pa
 (TBD)
 ## Planejamento e Gestão
 Uma vez configurado o seu escritório de projetos e ao menos um modelo de Planejamento Estratégico (Modelo de Plano), é hora de arregaçar as mangas e partir para o planejamento e a gestão dos seus projetos.
+* [Manual do Usuário - Planejamento e Gestão](https://github.com/sep-es-br/openpmo-web/wiki/Manual-do-Usu%C3%A1rio---Planejamento-e-Gest%C3%A3o)
