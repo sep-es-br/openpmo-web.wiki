@@ -1,5 +1,5 @@
 # O que não é:
-* O OpenPMO não é um MS Project! Não é adequado à gestão de tarefas horárias, diárias ou semanais, mas sim à gestão estratégica dos portfólios de projetos. Isso é feito através do monitoramento da evolução mensal das **entregas** e da superação dos marcos críticos dos projetos.
+* O OpenPMO não é um MS Project! Não é adequado à gestão de tarefas horárias, diárias ou semanais, mas sim à gestão estratégica dos portfólios de projetos. Isso é feito através do monitoramento da evolução mensal das **entregas** e da superação dos **marcos críticos** dos projetos.
 * O OpenPMO não é e nem será o gerente dos seus projetos.
 
 # O que é:
