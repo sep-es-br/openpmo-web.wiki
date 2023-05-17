@@ -4,8 +4,8 @@
 
 # O que é:
 * O OpenPMO é um sistema de apoio às atividades dos escritórios de projetos e dos diversos gestores da organização, na gestão estratégica dos projetos contemplados no Planejamento Estratégico da organização.
-* É um sistema capaz de se adaptar às características individuais de cada planejamento estratégico de cada escritório de projetos.
-* O OpenPMO dispõe de ferramentas que auxiliarão:
+* Um sistema capaz de se adaptar às características individuais de cada planejamento estratégico de cada escritório de projetos.
+* Um sistema que dispõe de ferramentas que auxiliarão:
   * os gestores dos projetos no macroplanejamento e acompanhamento  dos seus projetos, bem como no compartilhamento dessas informações com seus pares, parceiros, clientes e financiadores;
   * os gestores do escritório de projetos no monitoramento dos portfólios e na produção de informações estratégicas para a alta gestão;
 
