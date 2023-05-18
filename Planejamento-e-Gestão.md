@@ -10,6 +10,8 @@ Ao longo de todo o sistema você encontrará termos denominadores de diversos co
   * **Projeto**: Representa um projeto. Possui diversas propriedades customizadas prédefinidas, como público-alvo, objetivos, justificativas, premissas, etc. É o único tipo com gestão de linha de base.
   * **Entrega**: Representa um beneficio concreto a ser produzido e entregue ao cliente (no caso de projetos públicos, à sociedade). Único tipo que pode possuir (conforme configuração) cronograma físico x financeiro. Toda a apuração de custo x prazo x escopo é feita a partir dos cronogramas de entregas e marcos críticos (somente prazo).
   * **Marcos Críticos**: São marcos temporais que indicam datas importantes do projeto, como datas de ínicio dos trabalhos (kick-off), datas de conclusão de atividades chave, datas possíveis de riscos importantes, datas de conclusão de entregas, assinatura de contratos, inaugurações, etc.
-  * **Cronograma**: Cronograma físico x financeiro de produção e medição da entrega. Apresenta os valores mensais de físico (escopo) e custo planejado, estimado e realizado da entrega. Deve ser construído na fase de planejamento da entrega e atualizado mensalmente para refletir o realizado até o momento e as constantes reestimativas dos meses seguintes.
+**Propriedades de pacotes de trabalho**: Além das propriedades customizadas, que em geral, são valores simples como um número, um texto, uma lista, etc. alguns tipos de pacote de trabalho podem apresentar propriedades mais complexas, como:
+  * **Cronograma**: Presente apenas nos pacotes de trabalho do tipo Entrega, representa o cronograma físico x financeiro de produção e medição da entrega. Apresenta os valores mensais de físico (escopo) e custo planejado, estimado e realizado da entrega. Deve ser construído na fase de planejamento da entrega e atualizado mensalmente para refletir o realizado até o momento e as constantes reestimativas dos meses seguintes.
+  * **Partes Interessadas**: 
 
 
