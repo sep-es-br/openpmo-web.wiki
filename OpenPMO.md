@@ -14,7 +14,7 @@
 # Manual do Usuário
 ## Autenticação
 Todas as ações no OpenPMO são protegidas e requerem autenticação prévia para execução. O OpenPMO utiliza serviço externo de autenticação, que é definido durante a instalação do sistema. A instalação do Governo do Estado do Espírito Santo, por exemplo utiliza o serviço [Acesso Cidadão](https://acessocidadao.es.gov.br/), que é o serviço de autenticação oficial do Governo do ES. Outras instalações poderão utilizar outros sistemas de autenticação como o Google, por exemplo, com algumas adaptações.
-## Configurações e Cadastros
+## Configurações e Cadastros Básicos
 (TBD)
 ## Planejamento e Gestão
 Uma vez configurado o seu escritório de projetos e ao menos um modelo de Planejamento Estratégico (Modelo de Plano), é hora de arregaçar as mangas e partir para o planejamento e a gestão dos seus projetos.
